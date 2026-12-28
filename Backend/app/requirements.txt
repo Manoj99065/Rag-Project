@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+pydantic-settings
+python-multipart
+pypdf
+python-docx
+sentence-transformers
+faiss-cpu
+openai
+numpy
